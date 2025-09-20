@@ -1,0 +1,29 @@
+/* Additional styles for main content area */
+main#content {
+    background: #fff;
+    margin: 2rem 5%;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 2rem;
+    min-height: 60vh;
+    display: block;
+}
+
+/* Ensure page content is visible */
+.page-content {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Mobile responsive for content */
+@media (max-width: 768px) {
+    main#content {
+        margin: 1rem 2%;
+        padding: 1rem;
+        min-height: 50vh;
+    }
+}

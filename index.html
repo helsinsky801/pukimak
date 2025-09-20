@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MKG Capital Group - Profesional Trader</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts untuk tampilan profesional -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="nav-logo" data-page="home">MKG Capital Group</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#" class="nav-link" data-page="home">Beranda</a></li>
+                <li class="nav-item"><a href="#" class="nav-link" data-page="about">Tentang Kami</a></li>
+                <li class="nav-item"><a href="#" class="nav-link" data-page="services">Layanan</a></li>
+                <li class="nav-item"><a href="#" class="nav-link" data-page="team">Tim Kami</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Belajar Trading</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#" class="dropdown-link" data-page="learn1">Lesson 1: Forex</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn2">Lesson 2: Analisis Teknikal</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn3">Lesson 3: Manajemen Risiko</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn4">Lesson 4: Analisis Fundamental</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn5">Lesson 5: Strategi Trading</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn6">Lesson 6: Trading Saham</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn7">Lesson 7: Cryptocurrency</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn8">Lesson 8: Trading Komoditas</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn9">Lesson 9: Psikologi Trading</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn10">Lesson 10: Platform Trading</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn11">Lesson 11: Regulasi & Legalitas</a></li>
+                        <li><a href="#" class="dropdown-link" data-page="learn12">Lesson 12: Trading Plan</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="#" class="nav-link" data-page="contact">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main id="content">
+        <!-- Konten dinamis akan dimuat di sini oleh JavaScript -->
+    </main>
+
+    <!-- TradingView Chart Widget -->
+    <div id="tradingview-widget-container">
+        <div class="tradingview-widget" id="chart-advanced"></div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 MKG Capital Group. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+
+    <!-- Small 2024 indicator -->
+    <div class="year-indicator">2024</div>
+
+    <!-- TradingView Script -->
+    <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+
+    <!-- Muat semua script di akhir body untuk performa lebih baik -->
+    <script type="module" src="home.js"></script>
+    <script type="module" src="about.js"></script>
+    <script type="module" src="services.js"></script>
+    <script type="module" src="team.js"></script>
+    <script type="module" src="contact.js"></script>
+    <script type="module" src="tradingview.js"></script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
